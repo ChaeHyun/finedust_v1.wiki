@@ -28,7 +28,7 @@
 	&ServiceKey=[SERVIECE_KEY]
    ```
 
-+ DAUM API
++ 좌표변환
   + WGS84 to TM좌표로 변환한다.
    ```url
 	https://apis.daum.net/local/geo/transcoord
